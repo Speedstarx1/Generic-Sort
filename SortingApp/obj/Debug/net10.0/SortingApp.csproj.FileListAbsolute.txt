@@ -1,0 +1,11 @@
+/home/speedstarx1/Documents/Code/Generic_Sort/SortingApp/bin/Debug/net10.0/SortingApp.deps.json
+/home/speedstarx1/Documents/Code/Generic_Sort/SortingApp/bin/Debug/net10.0/SortingApp.dll
+/home/speedstarx1/Documents/Code/Generic_Sort/SortingApp/bin/Debug/net10.0/SortingApp.pdb
+/home/speedstarx1/Documents/Code/Generic_Sort/SortingApp/obj/Debug/net10.0/SortingApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/speedstarx1/Documents/Code/Generic_Sort/SortingApp/obj/Debug/net10.0/SortingApp.AssemblyInfoInputs.cache
+/home/speedstarx1/Documents/Code/Generic_Sort/SortingApp/obj/Debug/net10.0/SortingApp.AssemblyInfo.cs
+/home/speedstarx1/Documents/Code/Generic_Sort/SortingApp/obj/Debug/net10.0/SortingApp.csproj.CoreCompileInputs.cache
+/home/speedstarx1/Documents/Code/Generic_Sort/SortingApp/obj/Debug/net10.0/SortingApp.dll
+/home/speedstarx1/Documents/Code/Generic_Sort/SortingApp/obj/Debug/net10.0/refint/SortingApp.dll
+/home/speedstarx1/Documents/Code/Generic_Sort/SortingApp/obj/Debug/net10.0/SortingApp.pdb
+/home/speedstarx1/Documents/Code/Generic_Sort/SortingApp/obj/Debug/net10.0/ref/SortingApp.dll
